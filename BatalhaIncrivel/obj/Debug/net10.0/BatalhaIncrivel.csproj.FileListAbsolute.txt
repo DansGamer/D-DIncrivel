@@ -1,0 +1,15 @@
+C:\Users\Daniel\Documents\DS\D&DIncrivel\BatalhaIncrivel\obj\Debug\net10.0\BatalhaIncrivel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Daniel\Documents\DS\D&DIncrivel\BatalhaIncrivel\obj\Debug\net10.0\BatalhaIncrivel.AssemblyInfoInputs.cache
+C:\Users\Daniel\Documents\DS\D&DIncrivel\BatalhaIncrivel\obj\Debug\net10.0\BatalhaIncrivel.AssemblyInfo.cs
+C:\Users\Daniel\Documents\DS\D&DIncrivel\BatalhaIncrivel\obj\Debug\net10.0\BatalhaIncrivel.csproj.CoreCompileInputs.cache
+C:\Users\Daniel\Documents\DS\D&DIncrivel\BatalhaIncrivel\obj\Debug\net10.0\BatalhaIncrivel.sourcelink.json
+C:\Users\Daniel\Documents\DS\D&DIncrivel\BatalhaIncrivel\bin\Debug\net10.0\BatalhaIncrivel.exe
+C:\Users\Daniel\Documents\DS\D&DIncrivel\BatalhaIncrivel\bin\Debug\net10.0\BatalhaIncrivel.deps.json
+C:\Users\Daniel\Documents\DS\D&DIncrivel\BatalhaIncrivel\bin\Debug\net10.0\BatalhaIncrivel.runtimeconfig.json
+C:\Users\Daniel\Documents\DS\D&DIncrivel\BatalhaIncrivel\bin\Debug\net10.0\BatalhaIncrivel.dll
+C:\Users\Daniel\Documents\DS\D&DIncrivel\BatalhaIncrivel\bin\Debug\net10.0\BatalhaIncrivel.pdb
+C:\Users\Daniel\Documents\DS\D&DIncrivel\BatalhaIncrivel\obj\Debug\net10.0\BatalhaIncrivel.dll
+C:\Users\Daniel\Documents\DS\D&DIncrivel\BatalhaIncrivel\obj\Debug\net10.0\refint\BatalhaIncrivel.dll
+C:\Users\Daniel\Documents\DS\D&DIncrivel\BatalhaIncrivel\obj\Debug\net10.0\BatalhaIncrivel.pdb
+C:\Users\Daniel\Documents\DS\D&DIncrivel\BatalhaIncrivel\obj\Debug\net10.0\BatalhaIncrivel.genruntimeconfig.cache
+C:\Users\Daniel\Documents\DS\D&DIncrivel\BatalhaIncrivel\obj\Debug\net10.0\ref\BatalhaIncrivel.dll
